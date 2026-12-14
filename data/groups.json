@@ -1,5 +1,23 @@
 [
   {
+    "id": "fire-movement-financial-independence-hub-discord-18",
+    "title": "Stock Market & Dividends Discord",
+    "platform": "Discord",
+    "category": "Dividend Stocks",
+    "memberCount": "38,000+ members",
+    "description": "Discussion on dividend aristocrats, monthly income funds, and compounding dividend reinvestment.",
+    "joinUrl": "https://discord.gg/stocks",
+    "tags": [
+      "dividends",
+      "stocks",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "fire-movement-financial-independence-hub-discord-17",
     "title": "Capital Finance Global Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -980,23 +998,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "fire-movement-financial-independence-hub-discord-18",
-    "title": "Stock Market & Dividends Discord",
-    "platform": "Discord",
-    "category": "Dividend Stocks",
-    "memberCount": "38,000+ members",
-    "description": "Discussion on dividend aristocrats, monthly income funds, and compounding dividend reinvestment.",
-    "joinUrl": "https://discord.gg/stocks",
-    "tags": [
-      "dividends",
-      "stocks",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "fire-movement-financial-independence-hub-discord-19",
