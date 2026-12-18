@@ -1,5 +1,23 @@
 [
   {
+    "id": "fire-movement-financial-independence-hub-discord-19",
+    "title": "QuantMap Investing & Index Discord",
+    "platform": "Discord",
+    "category": "Passive Investing",
+    "memberCount": "32,000+ members",
+    "description": "Strict adherence to Jack Bogle's simple, low-cost broad index fund philosophy.",
+    "joinUrl": "https://discord.gg/investing",
+    "tags": [
+      "bogleheads",
+      "index",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "fire-movement-financial-independence-hub-discord-18",
     "title": "Stock Market & Dividends Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -998,23 +1016,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "fire-movement-financial-independence-hub-discord-19",
-    "title": "QuantMap Investing & Index Discord",
-    "platform": "Discord",
-    "category": "Passive Investing",
-    "memberCount": "32,000+ members",
-    "description": "Strict adherence to Jack Bogle's simple, low-cost broad index fund philosophy.",
-    "joinUrl": "https://discord.gg/investing",
-    "tags": [
-      "bogleheads",
-      "index",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "fire-movement-financial-independence-hub-discord-21",
