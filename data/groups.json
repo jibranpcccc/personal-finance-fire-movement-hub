@@ -1,5 +1,23 @@
 [
   {
+    "id": "fire-movement-financial-independence-hub-discord-21",
+    "title": "Real Estate Investors Discord",
+    "platform": "Discord",
+    "category": "Property Investment",
+    "memberCount": "41,000+ members",
+    "description": "Underwriting residential multi-family units, BRRRR renovations, and tenant management workflows.",
+    "joinUrl": "https://discord.gg/realestate",
+    "tags": [
+      "realestate",
+      "properties",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "fire-movement-financial-independence-hub-discord-19",
     "title": "QuantMap Investing & Index Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -1016,23 +1034,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "fire-movement-financial-independence-hub-discord-21",
-    "title": "Real Estate Investors Discord",
-    "platform": "Discord",
-    "category": "Property Investment",
-    "memberCount": "41,000+ members",
-    "description": "Underwriting residential multi-family units, BRRRR renovations, and tenant management workflows.",
-    "joinUrl": "https://discord.gg/realestate",
-    "tags": [
-      "realestate",
-      "properties",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "fire-movement-financial-independence-hub-telegram-22",
