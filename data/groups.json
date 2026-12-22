@@ -1,5 +1,23 @@
 [
   {
+    "id": "fire-movement-financial-independence-hub-telegram-22",
+    "title": "FIRE Movement Telegram",
+    "platform": "Telegram",
+    "category": "FIRE Insights",
+    "memberCount": "34,000+ members",
+    "description": "Daily articles on geo-arbitrage, healthcare in early retirement, and asset drawdown strategies.",
+    "joinUrl": "https://t.me/financialindependence",
+    "tags": [
+      "fire",
+      "retirement",
+      "telegram"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-22"
+  },
+  {
     "id": "fire-movement-financial-independence-hub-discord-21",
     "title": "Real Estate Investors Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-21"
   },
   {
@@ -1034,23 +1052,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "fire-movement-financial-independence-hub-telegram-22",
-    "title": "FIRE Movement Telegram",
-    "platform": "Telegram",
-    "category": "FIRE Insights",
-    "memberCount": "34,000+ members",
-    "description": "Daily articles on geo-arbitrage, healthcare in early retirement, and asset drawdown strategies.",
-    "joinUrl": "https://t.me/financialindependence",
-    "tags": [
-      "fire",
-      "retirement",
-      "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "fire-movement-financial-independence-hub-telegram-23",
