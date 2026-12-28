@@ -1,5 +1,23 @@
 [
   {
+    "id": "fire-movement-financial-independence-hub-telegram-24",
+    "title": "Dividend Investors Telegram",
+    "platform": "Telegram",
+    "category": "Dividend News",
+    "memberCount": "29,000+ members",
+    "description": "Quarterly dividend increase announcements, ex-dividend date calendars, and yield rankings.",
+    "joinUrl": "https://t.me/dividendinvestors",
+    "tags": [
+      "dividends",
+      "yield",
+      "telegram"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "id": "fire-movement-financial-independence-hub-telegram-23",
     "title": "Personal Finance Tips Telegram",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-26"
   },
   {
@@ -1070,23 +1088,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "fire-movement-financial-independence-hub-telegram-24",
-    "title": "Dividend Investors Telegram",
-    "platform": "Telegram",
-    "category": "Dividend News",
-    "memberCount": "29,000+ members",
-    "description": "Quarterly dividend increase announcements, ex-dividend date calendars, and yield rankings.",
-    "joinUrl": "https://t.me/dividendinvestors",
-    "tags": [
-      "dividends",
-      "yield",
-      "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "fire-movement-financial-independence-hub-telegram-25",
