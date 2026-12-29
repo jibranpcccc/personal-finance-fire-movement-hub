@@ -1,5 +1,23 @@
 [
   {
+    "id": "fire-movement-financial-independence-hub-telegram-25",
+    "title": "Value Investing Hub Telegram",
+    "platform": "Telegram",
+    "category": "Fundamental Analysis",
+    "memberCount": "24,000+ members",
+    "description": "Annual report highlights, insider transaction filings, and margin-of-safety stock write-ups.",
+    "joinUrl": "https://t.me/valueinvesting",
+    "tags": [
+      "value",
+      "investing",
+      "telegram"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-29"
+  },
+  {
     "id": "fire-movement-financial-independence-hub-telegram-24",
     "title": "Dividend Investors Telegram",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-28"
   },
   {
@@ -1088,23 +1106,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "fire-movement-financial-independence-hub-telegram-25",
-    "title": "Value Investing Hub Telegram",
-    "platform": "Telegram",
-    "category": "Fundamental Analysis",
-    "memberCount": "24,000+ members",
-    "description": "Annual report highlights, insider transaction filings, and margin-of-safety stock write-ups.",
-    "joinUrl": "https://t.me/valueinvesting",
-    "tags": [
-      "value",
-      "investing",
-      "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "fire-movement-financial-independence-hub-forum-26",
