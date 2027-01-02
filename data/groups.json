@@ -1,5 +1,23 @@
 [
   {
+    "id": "fire-movement-financial-independence-hub-forum-27",
+    "title": "Early Retirement Forum",
+    "platform": "Forum",
+    "category": "Early Retirement",
+    "memberCount": "160,000+ members",
+    "description": "Long-running forum where early retirees share actual budget telemetry, ACA healthcare navigation, and lifestyle tips.",
+    "joinUrl": "https://www.early-retirement.org/forums/",
+    "tags": [
+      "early-retirement",
+      "fire",
+      "forum"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "fire-movement-financial-independence-hub-forum-26",
     "title": "Bogleheads Official Forum",
     "platform": "Forum",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1124,23 +1142,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "fire-movement-financial-independence-hub-forum-27",
-    "title": "Early Retirement Forum",
-    "platform": "Forum",
-    "category": "Early Retirement",
-    "memberCount": "160,000+ members",
-    "description": "Long-running forum where early retirees share actual budget telemetry, ACA healthcare navigation, and lifestyle tips.",
-    "joinUrl": "https://www.early-retirement.org/forums/",
-    "tags": [
-      "early-retirement",
-      "fire",
-      "forum"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "fire-movement-financial-independence-hub-forum-28",
